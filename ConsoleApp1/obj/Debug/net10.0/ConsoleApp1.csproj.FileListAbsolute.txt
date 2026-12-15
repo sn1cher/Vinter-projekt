@@ -1,0 +1,48 @@
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.exe
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.deps.json
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.json
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.dev.json
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.dll
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.pdb
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\bin\Debug\net10.0\Raylib-cs.dll
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\bin\Debug\net10.0\runtimes\browser-wasm\native\raylib.a
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\bin\Debug\net10.0\runtimes\linux-x64\native\libraylib.so
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\bin\Debug\net10.0\runtimes\osx-arm64\native\libraylib.dylib
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\bin\Debug\net10.0\runtimes\osx-x64\native\libraylib.dylib
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\bin\Debug\net10.0\runtimes\win-x64\native\raylib.dll
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\bin\Debug\net10.0\runtimes\win-x86\native\raylib.dll
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfo.cs
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\obj\Debug\net10.0\ConsoleA.CB28C8CC.Up2Date
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.dll
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleApp1.dll
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
+C:\Users\nazar.hural\Desktop\programmering\PacManGame\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.exe
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.deps.json
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.json
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.runtimeconfig.dev.json
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.dll
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\bin\Debug\net10.0\ConsoleApp1.pdb
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\bin\Debug\net10.0\Raylib-cs.dll
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\bin\Debug\net10.0\runtimes\browser-wasm\native\raylib.a
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\bin\Debug\net10.0\runtimes\linux-x64\native\libraylib.so
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\bin\Debug\net10.0\runtimes\osx-arm64\native\libraylib.dylib
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\bin\Debug\net10.0\runtimes\osx-x64\native\libraylib.dylib
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\bin\Debug\net10.0\runtimes\win-x64\native\raylib.dll
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\bin\Debug\net10.0\runtimes\win-x86\native\raylib.dll
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.AssemblyInfo.cs
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\obj\Debug\net10.0\ConsoleA.CB28C8CC.Up2Date
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.dll
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleApp1.dll
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
+C:\Users\nazar.hural\Desktop\programmering\Vinter projekt\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
